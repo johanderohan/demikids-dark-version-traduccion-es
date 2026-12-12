@@ -2,6 +2,8 @@
 
 [![Invítame a un café en Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanderohan)
 
+Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en Castellano](https://parchesencastellano.com/traducciones/game-boy-advance/demikids-dark-version)**.
+
 Traducción al **español de España** de *DemiKids: Dark Version* (Game Boy Advance, 2003; en Japón,
 *Shin Megami Tensei: Devil Children — Yami no Sho*), el RPG de Atlus de reclutar y fusionar demonios
 que nunca salió en español.
