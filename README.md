@@ -4,9 +4,9 @@
 
 Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en Castellano](https://parchesencastellano.com/traducciones/game-boy-advance/demikids-dark-version)**.
 
-[Descargar el parche v1.1](https://github.com/johanderohan/demikids-dark-version-traduccion-es/releases/tag/v1.1) · En revisión
+[Descargar el parche v1.2](https://github.com/johanderohan/demikids-dark-version-traduccion-es/releases/tag/v1.2) · En revisión
 
-Traducción al español de España de DemiKids: Dark Version (Shin Megami Tensei: Devil Children — Yami no Sho en Japón), el RPG de Atlus de reclutar, negociar y fusionar demonios. Incluye los diálogos, las negociaciones, los mensajes de combate, los menús, los objetos y magias y las fichas del Demonario, una fuente con tildes, ñ, ¡, ¿ y comillas latinas (también en el teclado del nombre) y los rótulos gráficos de los menús redibujados con las letras del propio juego. Se traduce desde el inglés de la versión estadounidense, con biblia de términos y revisión editorial asistida por IA. La versión 1.1 adapta los indicadores de combate y los rótulos del casino.
+Traducción al español de España de DemiKids: Dark Version (Shin Megami Tensei: Devil Children — Yami no Sho en Japón), el RPG de Atlus de reclutar, negociar y fusionar demonios. Incluye los diálogos, las negociaciones, los mensajes de combate, los menús, los objetos y magias y las fichas del Demonario, una fuente con tildes, ñ, ¡, ¿ y comillas latinas (también en el teclado del nombre) y los rótulos gráficos de los menús redibujados con las letras del propio juego. Se traduce desde el inglés de la versión estadounidense, con biblia de términos y revisión editorial asistida por IA. La versión 1.2 corrige la puntuación de un diálogo entre Lena y Amy.
 
 ## Cómo aplicar el parche
 
@@ -15,16 +15,20 @@ Aplica el parche a tu propia copia de **DemiKids - Dark Version (USA).gba** de 8
 Puedes utilizar [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) o ejecutar el siguiente comando con xdelta3.
 
 ```bash
-xdelta3 -d -s "DemiKids - Dark Version (USA).gba" demikids-dark-version-gba-es-v1.1.xdelta "dark-es.gba"
+xdelta3 -d -s "DemiKids - Dark Version (USA).gba" demikids-dark-version-gba-es-v1.2.xdelta "dark-es.gba"
 ```
 
 | Fichero | Huella |
 |---|---|
 | Original de 8 MiB, MD5 | `4a28daa8f0c619ad90ca97b3b941353d` |
-| Resultado de 16 MiB, MD5 | `6d2e17db2655803b96a7e87fd4629d31` |
-| Parche, SHA-256 | `447aa5df597c25919872e467f82e349194d6563847d10233b3805ad37e7a0332` |
+| Resultado de 16 MiB, MD5 | `9c8bee9ae82b1c840343a42e13b12ac4` |
+| Parche, SHA-256 | `99674da25a5dadcecfbfccc82bf423ea050581cf345dd4539c5cd8cd2b474ad3` |
 
 ## Comprobaciones y limitaciones
+
+En el aula inicial, si hablas con Amy desde abajo y abres el mapa con SELECT sin moverte, Akira puede quedar atrapado al cerrarlo. También ocurre en el original estadounidense y sigue presente en la v1.2. Para evitarlo, habla con Amy desde su izquierda o aléjate antes de abrir el mapa.
+
+En mGBA se comprobó el diálogo corregido y se comparó el comportamiento del mapa en el original estadounidense, la v1.1 y la v1.2.
 
 Prueba en mGBA desde partida nueva hasta derrotar a Gargoyle con Gale. Se comprobó la orden Cubrir, la incorporación de tres aliados, el guardado y la carga tras reiniciar.
 
@@ -43,6 +47,10 @@ Las mayúsculas con tilde quedan un píxel más bajas que el resto de letras, y 
 No se ha probado la conexión entre consolas, ni en consola real o flashcart.
 
 ## Cambios por versión
+
+### v1.2
+
+Corregida la puntuación de «Pues, ¿por qué no?» en el diálogo de Lena y Amy.
 
 ### v1.1
 
