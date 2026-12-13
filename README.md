@@ -4,9 +4,9 @@
 
 Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en Castellano](https://parchesencastellano.com/traducciones/game-boy-advance/demikids-dark-version)**.
 
-[Descargar el parche v1.3](https://github.com/johanderohan/demikids-dark-version-traduccion-es/releases/tag/v1.3) · En revisión
+[Descargar el parche v1.4](https://github.com/johanderohan/demikids-dark-version-traduccion-es/releases/tag/v1.4) · En revisión
 
-Traducción al español de España de DemiKids: Dark Version (Shin Megami Tensei: Devil Children — Yami no Sho en Japón), el RPG de Atlus de reclutar, negociar y fusionar demonios. Incluye los diálogos, las negociaciones, los mensajes de combate, los menús, los objetos y magias y las fichas del Demonario, una fuente con tildes, ñ, ¡, ¿ y comillas latinas (también en el teclado del nombre) y los rótulos gráficos de los menús redibujados con las letras del propio juego. Se traduce desde el inglés de la versión estadounidense, con biblia de términos y revisión editorial asistida por IA. La versión 1.3 recupera líneas de diálogo que quedaban ocultas y ajusta dos rótulos.
+Traducción al español de España de DemiKids: Dark Version (Shin Megami Tensei: Devil Children — Yami no Sho en Japón), el RPG de Atlus de reclutar, negociar y fusionar demonios. Incluye los diálogos, las negociaciones, los mensajes de combate, los menús, los objetos y magias y las fichas del Demonario, una fuente con tildes, ñ, ¡, ¿ y comillas latinas (también en el teclado del nombre) y los rótulos gráficos de los menús redibujados con las letras del propio juego. Se traduce desde el inglés de la versión estadounidense, con biblia de términos y revisión editorial asistida por IA. La versión 1.4 muestra las palabras «Técnica», «Posada», «Comprar» y «Vender» sin abreviar.
 
 ## Cómo aplicar el parche
 
@@ -15,20 +15,22 @@ Aplica el parche a tu propia copia de **DemiKids - Dark Version (USA).gba** de 8
 Puedes utilizar [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) o ejecutar el siguiente comando con xdelta3.
 
 ```bash
-xdelta3 -d -s "DemiKids - Dark Version (USA).gba" demikids-dark-version-gba-es-v1.3.xdelta "dark-es.gba"
+xdelta3 -d -s "DemiKids - Dark Version (USA).gba" demikids-dark-version-gba-es-v1.4.xdelta "dark-es.gba"
 ```
 
 | Fichero | Huella |
 |---|---|
 | Original de 8 MiB, MD5 | `4a28daa8f0c619ad90ca97b3b941353d` |
-| Resultado de 16 MiB, MD5 | `28fdd1d8e970c37a001dd34ac97d3de4` |
-| Parche, SHA-256 | `c2cba208f5a8ad999af977e61d03c02f95138215453954bac3f765544bae5bc8` |
+| Resultado de 16 MiB, MD5 | `50f855da12826bb3cdd8ccb7e936f6b6` |
+| Parche, SHA-256 | `4aa83d2fa12e938c0be336ab4fdbd4befb14139eddd60d5c93f0a086b06c42f8` |
 
 ## Comprobaciones y limitaciones
 
+En mGBA se comprobó «Técnica» en combate, se abrieron las opciones de compra y venta de Hueyville y se probaron ambas respuestas en la posada. Los cuatro rótulos usan letras más estrechas.
+
 En mGBA se comprobaron los cuatro diálogos del inicio, la escena de Pixy en las escaleras, la orden de combate y las dos respuestas en la posada de Hueyville. La puntuación del ataque por sorpresa se verificó en los textos de combate. El resto de los saltos corregidos se verificó mediante una auditoría de la ROM.
 
-En el aula inicial, si hablas con Amy desde abajo y abres el mapa con SELECT sin moverte, Akira puede quedar atrapado al cerrarlo. También ocurre en el original estadounidense y sigue presente en la v1.3. Para evitarlo, habla con Amy desde su izquierda o aléjate antes de abrir el mapa.
+En el aula inicial, si hablas con Amy desde abajo y abres el mapa con SELECT sin moverte, Akira puede quedar atrapado al cerrarlo. También ocurre en el original estadounidense y sigue presente en la v1.4. Para evitarlo, habla con Amy desde su izquierda o aléjate antes de abrir el mapa.
 
 En mGBA se comprobó el diálogo corregido y se comparó el comportamiento del mapa en el original estadounidense, la v1.1 y la v1.2.
 
@@ -49,6 +51,10 @@ Las mayúsculas con tilde quedan un píxel más bajas que el resto de letras, y 
 No se ha probado la conexión entre consolas, ni en consola real o flashcart.
 
 ## Cambios por versión
+
+### v1.4
+
+«Técnica», «Posada», «Comprar» y «Vender» ya se leen completas en sus menús.
 
 ### v1.3
 
