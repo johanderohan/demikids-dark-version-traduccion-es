@@ -4,7 +4,7 @@
 
 Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en Castellano](https://parchesencastellano.com/traducciones/game-boy-advance/demikids-dark-version)**.
 
-[Descargar el parche v1.4](https://github.com/johanderohan/demikids-dark-version-traduccion-es/releases/tag/v1.4) · En revisión
+[Descargar el parche v1.5](https://github.com/johanderohan/demikids-dark-version-traduccion-es/releases/tag/v1.5) · En revisión
 
 Traducción al español de España de DemiKids: Dark Version (Shin Megami Tensei: Devil Children — Yami no Sho en Japón), el RPG de Atlus de reclutar, negociar y fusionar demonios. Incluye los diálogos, las negociaciones, los mensajes de combate, los menús, los objetos y magias y las fichas del Demonario, una fuente con tildes, ñ, ¡, ¿ y comillas latinas (también en el teclado del nombre) y los rótulos gráficos de los menús redibujados con las letras del propio juego. Se traduce desde el inglés de la versión estadounidense, con biblia de términos y revisión editorial asistida por IA. La versión 1.4 muestra las palabras «Técnica», «Posada», «Comprar» y «Vender» sin abreviar.
 
@@ -15,14 +15,14 @@ Aplica el parche a tu propia copia de **DemiKids - Dark Version (USA).gba** de 8
 Puedes utilizar [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) o ejecutar el siguiente comando con xdelta3.
 
 ```bash
-xdelta3 -d -s "DemiKids - Dark Version (USA).gba" demikids-dark-version-gba-es-v1.4.xdelta "dark-es.gba"
+xdelta3 -d -s "DemiKids - Dark Version (USA).gba" demikids-dark-version-gba-es-v1.5.xdelta "dark-es.gba"
 ```
 
 | Fichero | Huella |
 |---|---|
 | Original de 8 MiB, MD5 | `4a28daa8f0c619ad90ca97b3b941353d` |
-| Resultado de 16 MiB, MD5 | `50f855da12826bb3cdd8ccb7e936f6b6` |
-| Parche, SHA-256 | `4aa83d2fa12e938c0be336ab4fdbd4befb14139eddd60d5c93f0a086b06c42f8` |
+| Resultado de 16 MiB, MD5 | `eafa75e0760c398894e88210f9a4b4fb` |
+| Parche, SHA-256 | `ac67a81787bd7cf8d0cae9693fbb62e815040a7c1f050c120d5f30d5c683f602` |
 
 ## Comprobaciones y limitaciones
 
@@ -30,7 +30,7 @@ En mGBA se comprobó «Técnica» en combate, se abrieron las opciones de compra
 
 En mGBA se comprobaron los cuatro diálogos del inicio, la escena de Pixy en las escaleras, la orden de combate y las dos respuestas en la posada de Hueyville. La puntuación del ataque por sorpresa se verificó en los textos de combate. El resto de los saltos corregidos se verificó mediante una auditoría de la ROM.
 
-En el aula inicial, si hablas con Amy desde abajo y abres el mapa con SELECT sin moverte, Akira puede quedar atrapado al cerrarlo. También ocurre en el original estadounidense y sigue presente en la v1.4. Para evitarlo, habla con Amy desde su izquierda o aléjate antes de abrir el mapa.
+Al cerrar el mapa abierto con SELECT en el aula inicial, Amy vuelve a su posición y Akira puede moverse aunque le hayas hablado desde abajo. Este atasco también ocurría en el original estadounidense.
 
 En mGBA se comprobó el diálogo corregido y se comparó el comportamiento del mapa en el original estadounidense, la v1.1 y la v1.2.
 
@@ -51,6 +51,10 @@ Las mayúsculas con tilde quedan un píxel más bajas que el resto de letras, y 
 No se ha probado la conexión entre consolas, ni en consola real o flashcart.
 
 ## Cambios por versión
+
+### v1.5
+
+Al cerrar el mapa abierto con SELECT en el aula inicial, Amy vuelve a su posición y Akira puede moverse aunque le hayas hablado desde abajo. Este atasco también ocurría en el original estadounidense.
 
 ### v1.4
 
